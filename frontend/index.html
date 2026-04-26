@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tessera — Daily Mosaic</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>tessera</h1>
+    <span class="tag">a mosaic of independent signals → one high-conviction options trade</span>
+    <div class="controls">
+      <input id="asof" type="date" />
+      <button id="rescan">rescan</button>
+      <span id="status"></span>
+    </div>
+  </header>
+
+  <main>
+    <section id="summary"></section>
+    <table id="setups">
+      <thead>
+        <tr>
+          <th>ticker</th>
+          <th>tier</th>
+          <th>score</th>
+          <th>dir</th>
+          <th>strike</th>
+          <th>type</th>
+          <th>expiry</th>
+          <th>mid</th>
+          <th class="sig">mom</th>
+          <th class="sig">sqz</th>
+          <th class="sig">flw</th>
+          <th class="sig">iv</th>
+          <th class="sig">cat</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
